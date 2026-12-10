@@ -1,0 +1,27 @@
+
+# Maven
+target/
+!.mvn/wrapper/maven-wrapper.jar
+
+# IntelliJ
+.idea/
+*.iml
+
+# Logs
+*.log
+logs/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+application-local.properties
+
+# Local databases and vector storage
+qdrant_storage/
+anythingllm_storage/
+*.db
+
+# OS files
+.DS_Store
+Thumbs.db
